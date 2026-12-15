@@ -578,6 +578,50 @@ body{font-size:17px}
   .rules-footerline span:last-child{width:100%}
 }
 
+
+/* ===== Section labels: stronger hierarchy and legibility ===== */
+.section-kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  width:max-content;
+  max-width:100%;
+  min-height:46px;
+  margin-bottom:52px;
+  padding:5px 18px 5px 6px;
+  border:1px solid rgba(89,61,52,.12);
+  border-radius:999px;
+  background:#593D34;
+  color:#FFF9F0;
+  font:800 12px/1 var(--support);
+  letter-spacing:.13em;
+  box-shadow:0 5px 16px rgba(89,61,52,.09);
+}
+.section-kicker span{
+  display:grid;
+  place-items:center;
+  flex:0 0 34px;
+  width:34px;
+  height:34px;
+  margin:0;
+  border-radius:50%;
+  background:#D88757;
+  color:#FFF9F0;
+  font:900 12px/1 var(--support);
+  letter-spacing:0;
+}
+@media(max-width:650px){
+  .section-kicker{
+    min-height:42px;
+    margin-bottom:32px;
+    padding:4px 14px 4px 5px;
+    gap:10px;
+    font-size:10px;
+    letter-spacing:.11em;
+  }
+  .section-kicker span{flex-basis:32px;width:32px;height:32px;font-size:11px}
+}
+
 </style>
 </head>
 <body>
