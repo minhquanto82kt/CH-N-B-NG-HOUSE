@@ -209,6 +209,178 @@ a{color:inherit;text-decoration:none}
 .logo-card-image{width:min(470px,94%);min-height:0;padding:0;background:transparent;border:0;box-shadow:none;border-radius:8px;transform:none;overflow:hidden}
 .logo-card-image img{display:block;width:100%;height:auto;object-fit:contain;border-radius:8px}
 @media(max-width:650px){.logo-card-image{width:min(390px,94%)}}
+
+/* ===== Readability & presentation-size refinement ===== */
+body{font-size:17px}
+.site-header{height:84px;padding-inline:5vw}
+.brand-lockup{font-size:21px;gap:13px}
+.mini-mark{width:36px;height:36px;font-size:21px}
+.main-nav{gap:30px;font-size:14px}
+.header-cta{font-size:13px;padding:12px 19px}
+.section-wrap{width:min(1280px,90vw)}
+.hero{min-height:740px;gap:4.5vw;padding-top:76px;padding-bottom:90px}
+.eyebrow{font-size:13px;letter-spacing:.14em;margin-bottom:23px}
+.eyebrow-dot{width:9px;height:9px}
+.hero h1{font-size:clamp(76px,8vw,116px)}
+.hero-intro{font-size:19px;max-width:510px;line-height:1.75}
+.button{font-size:15px;padding:17px 24px}
+.hero-note{font-size:11px}
+.hero-art{min-height:540px}
+.logo-card-image{width:min(530px,96%)}
+.float-tag{font-size:11px;padding:12px 18px}
+.ticker{padding:19px 0;font-size:13px}
+.section{padding:138px 0}
+.section-kicker{font-size:13px;margin-bottom:52px}
+.story-grid{gap:44px}
+.story-main h2,.section-heading h2,.rules-grid h2{font-size:clamp(58px,6vw,82px)}
+.body-large{font-size:22px;line-height:1.65}
+.body-copy{font-size:17px;line-height:1.8}
+.value-card{padding:23px 22px;border-radius:19px}
+.value-icon{font-size:28px}
+.value-card b{font-size:23px}
+.value-card p{font-size:15px;line-height:1.55}
+.section-heading{margin-bottom:55px}
+.section-desc{max-width:440px;font-size:17px;line-height:1.75}
+.palette-grid{gap:16px}
+.swatch{min-height:330px;padding:21px;border-radius:20px}
+.swatch-top{font-size:10px}
+.swatch-bottom h3{font-size:27px}
+.swatch-bottom p{font-size:15px}
+.swatch-bottom small{font-size:13px;line-height:1.5}
+.color-note{margin-top:27px;padding:22px 25px}
+.color-note span{font-size:28px}
+.color-note p{font-size:15px}
+.type-list{gap:17px}
+.type-card{padding:30px 34px;border-radius:20px}
+.type-meta{font-size:12px}
+.type-sample{font-size:clamp(40px,5vw,66px);margin:29px 0 12px;line-height:1.16}
+.type-card p{font-size:15px;line-height:1.65}
+.type-rule{gap:14px;margin-top:25px}
+.type-rule b,.type-rule span{font-size:13px;padding:11px 16px}
+.element-grid{gap:18px}
+.element-card{padding:18px;border-radius:20px}
+.element-art{height:220px;border-radius:15px;margin-bottom:20px}
+.element-card h3{font-size:26px}
+.element-card p{font-size:14px;line-height:1.7}
+.mascot-note{margin-top:24px;padding:25px;gap:28px}
+.mascot-face{font-size:36px}
+.mascot-note b{font-size:23px}
+.mascot-note p{font-size:15px;line-height:1.7}
+.slogan-panel{padding:96px 32px;border-radius:30px}
+.slogan-panel h2{font-size:clamp(48px,6vw,78px)}
+.slogan-panel>p:not(.eyebrow){font-size:17px}
+.slogan-signature{font-size:12px}
+.application-grid{gap:20px}
+.mockup{padding:17px;border-radius:21px}
+.mock-top{font-size:11px;padding:5px 4px 15px}
+.social-art,.package-scene,.web-scene{height:360px}
+.social-art{padding:34px 25px}
+.social-art p{font-size:45px}
+.social-sticker{width:76px;height:76px;font-size:12px}
+.social-art small{font-size:10px}
+.mock-caption{padding:19px 5px 5px;gap:5px}
+.mock-caption b{font-size:23px}
+.mock-caption span{font-size:13px}
+.package-box{width:235px;height:210px}
+.package-box b{font-size:29px}
+.package-box small{font-size:10px}
+.package-stamp{font-size:19px}
+.package-tag{font-size:10px}
+.web-nav{height:45px;padding:15px 12px;font-size:10px}
+.web-nav span{font-size:8px}
+.web-hero{height:230px;padding:30px 21px}
+.web-hero small{font-size:9px}
+.web-hero b{font-size:52px}
+.web-hero>span{font-size:10px}
+.web-hero i{font-size:9px;padding:9px 12px}
+.web-products{padding:12px;gap:10px}
+.web-products span{height:58px}
+.rules-grid{gap:95px}
+.rule{gap:15px}
+.rule-symbol{flex-basis:31px;height:31px;font-size:16px}
+.rule b{font-size:21px}
+.rule p{font-size:14px;line-height:1.7}
+.site-footer{padding:34px 5vw}
+.footer-paw{width:45px;height:45px;font-size:24px}
+.footer-brand b{font-size:21px}
+.footer-brand small{font-size:12px}
+.site-footer p,.site-footer>a{font-size:12px}
+@media(max-width:900px){
+  .site-header{height:76px}
+  .main-nav{gap:15px}.main-nav a{font-size:11px}
+  .hero{min-height:650px}
+  .hero h1{font-size:clamp(68px,8vw,88px)}
+  .section{padding:105px 0}
+  .palette-grid{grid-template-columns:repeat(3,1fr)}
+  .swatch{min-height:280px}
+  .rules-grid{gap:45px}
+}
+@media(max-width:650px){
+  body{font-size:16px}
+  .site-header{height:68px;padding-inline:5vw}
+  .brand-lockup{font-size:17px;gap:9px}
+  .mini-mark{width:31px;height:31px;font-size:18px}
+  .header-cta{font-size:10px;padding:9px 12px}
+  .hero{min-height:0;padding-top:62px;padding-bottom:58px;gap:18px}
+  .hero h1{font-size:clamp(57px,13vw,76px)}
+  .hero-intro{font-size:16px;line-height:1.7}
+  .eyebrow{font-size:11px}
+  .button{font-size:13px;padding:14px 18px}
+  .hero-art{min-height:360px}
+  .logo-card-image{width:min(390px,96%)}
+  .float-tag{font-size:9px;padding:9px 12px}
+  .ticker{font-size:10px;padding:14px 0}
+  .section{padding:82px 0}
+  .section-kicker{font-size:11px;margin-bottom:30px}
+  .story-main h2,.section-heading h2{font-size:clamp(46px,11vw,62px)}
+  .body-large{font-size:18px}
+  .body-copy{font-size:15px}
+  .value-card{padding:18px}
+  .value-card b{font-size:21px}
+  .value-card p{font-size:14px}
+  .section-desc{font-size:15px;line-height:1.7}
+  .palette-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .swatch{min-height:220px;padding:14px;border-radius:15px}
+  .swatch-top{font-size:7px}
+  .swatch-bottom h3{font-size:20px}
+  .swatch-bottom p{font-size:12px}
+  .swatch-bottom small{font-size:10px}
+  .color-note{padding:15px;gap:10px}
+  .color-note p{font-size:12px}
+  .type-card{padding:19px}
+  .type-meta{font-size:9px}
+  .type-sample{font-size:clamp(29px,7.5vw,42px);margin:19px 0 9px}
+  .type-card p{font-size:12px}
+  .type-rule b,.type-rule span{font-size:10px;padding:8px 10px}
+  .element-grid{gap:10px}
+  .element-card{padding:11px}
+  .element-art{height:135px;margin-bottom:13px}
+  .element-card h3{font-size:19px}
+  .element-card p{font-size:11px}
+  .mascot-note{padding:16px;gap:12px}
+  .mascot-face{font-size:19px}
+  .mascot-note b{font-size:17px}
+  .mascot-note p{font-size:12px}
+  .slogan-panel{padding:58px 16px}
+  .slogan-panel h2{font-size:clamp(34px,8.5vw,48px)}
+  .slogan-panel>p:not(.eyebrow){font-size:13px;line-height:1.6}
+  .slogan-signature{font-size:9px}
+  .mockup{padding:12px}
+  .mock-top{font-size:8px}
+  .social-art,.package-scene,.web-scene{height:290px}
+  .social-art p{font-size:38px}
+  .mock-caption b{font-size:20px}
+  .mock-caption span{font-size:11px}
+  .rules-grid{gap:25px}
+  .rules-grid h2{font-size:48px}
+  .rule b{font-size:18px}
+  .rule p{font-size:12px}
+  .site-footer{padding:24px 5vw}
+  .footer-brand b{font-size:17px}
+  .footer-brand small{font-size:10px}
+  .site-footer p,.site-footer>a{font-size:10px}
+}
+
 </style>
 </head>
 <body>
@@ -290,14 +462,14 @@ a{color:inherit;text-decoration:none}
       <div class="section-kicker"><span>03</span> / TYPOGRAPHY</div>
       <div class="section-heading">
         <div><p class="eyebrow">TYPE WITH PERSONALITY</p><h2>Chữ cũng<br><span>biết vui.</span></h2></div>
-        <p class="section-desc">Ba kiểu chữ, ba vai trò rõ ràng. Kết hợp sự tròn trịa, thân thiện với khả năng đọc tốt trên cả màn hình điện thoại và ấn phẩm in.</p>
+        <p class="section-desc">Hai kiểu chữ, ba cấp độ sử dụng rõ ràng. Coiny tạo cá tính vui nhộn; Nunito đảm bảo nội dung tiếng Việt dễ đọc trên màn hình và ấn phẩm in.</p>
       </div>
       <div class="type-list">
-        <article class="type-card type-display"><div class="type-meta"><span>01 / DISPLAY FONT</span><b>FREDOKA · BOLD / SEMIBOLD</b></div><div class="type-sample">Hello, little buddy!</div><p>Dành cho headline, tên bộ sưu tập và thông điệp ngắn cần tạo cảm xúc.</p></article>
-        <article class="type-card type-body"><div class="type-meta"><span>02 / BODY FONT</span><b>NUNITO SANS · REGULAR / 600 / 800</b></div><div class="type-sample">Những món đồ xinh cho bé cưng.</div><p>Dành cho mô tả sản phẩm, caption, nội dung website và thông tin cần đọc nhanh.</p></article>
-        <article class="type-card type-support"><div class="type-meta"><span>03 / SUPPORTING FONT</span><b>BE VIETNAM PRO · MEDIUM / SEMIBOLD</b></div><div class="type-sample">CHÂN BÔNG SẢI BƯỚC</div><p>Dành cho slogan, nhãn thông tin, thông số và các dòng chữ in hoa.</p></article>
+        <article class="type-card type-display"><div class="type-meta"><span>01 / DISPLAY FONT</span><b>COINY · DISPLAY</b></div><div class="type-sample">Chân bông sải bước<br>Sen rước đồ xinh</div><p>Dành cho headline, tên bộ sưu tập và thông điệp ngắn cần tạo cảm xúc.</p></article>
+        <article class="type-card type-body"><div class="type-meta"><span>02 / BODY FONT</span><b>NUNITO · REGULAR / SEMIBOLD / EXTRA BOLD</b></div><div class="type-sample">Những món đồ xinh cho bé cưng.</div><p>Dành cho mô tả sản phẩm, caption, nội dung website và thông tin cần đọc nhanh.</p></article>
+        <article class="type-card type-support"><div class="type-meta"><span>03 / SUPPORTING FONT</span><b>NUNITO · MEDIUM / SEMIBOLD</b></div><div class="type-sample">CHÂN BÔNG SẢI BƯỚC</div><p>Dành cho slogan, nhãn thông tin, thông số và các dòng chữ in hoa.</p></article>
       </div>
-      <div class="type-rule"><b>Hierarchy</b><span>H1 · Fredoka Bold</span><span>H2 · Fredoka Semibold</span><span>Body · Nunito Sans Regular</span><span>Label · Be Vietnam Pro Semibold</span></div>
+      <div class="type-rule"><b>Hierarchy</b><span>H1 · Coiny</span><span>H2 · Coiny</span><span>Body · Nunito Regular</span><span>Label · Nunito Semibold</span></div>
     </section>
 
     <section class="section graphic-section" id="elements">
