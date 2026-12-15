@@ -421,6 +421,163 @@ body{font-size:17px}
   .story-grid,.type-section,.rules-section{padding-left:5vw;padding-right:5vw;}
 }
 
+
+/* ===== Section 06: editorial Do / Don't system ===== */
+.rules-section{
+  padding:clamp(88px,10vw,150px) 0 100px;
+  background:#F0E5D4;
+  overflow:hidden;
+}
+.rules-intro{
+  display:grid;
+  grid-template-columns:1.1fr .7fr;
+  align-items:end;
+  gap:clamp(30px,7vw,110px);
+  margin-bottom:54px;
+}
+.rules-intro h2{
+  margin:0;
+  color:var(--cocoa);
+  font:600 clamp(64px,8vw,112px)/.88 var(--display);
+  letter-spacing:-.065em;
+}
+.rules-intro h2 span{color:var(--orange)}
+.rules-intro-note{
+  position:relative;
+  max-width:390px;
+  padding:10px 0 8px 28px;
+  border-left:2px solid rgba(89,61,52,.24);
+}
+.rules-paw{display:block;color:var(--orange);font-size:34px;line-height:1;margin-bottom:15px}
+.rules-intro-note p{
+  margin:0 0 18px;
+  color:var(--cocoa);
+  font:700 19px/1.55 var(--support);
+}
+.rules-intro-note small{
+  color:#8B7667;
+  font:800 9px var(--support);
+  letter-spacing:.14em;
+}
+.rules-panels{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:22px;
+  align-items:stretch;
+}
+.rules-panel{
+  position:relative;
+  min-width:0;
+  padding:clamp(24px,3vw,42px);
+  border-radius:26px;
+  overflow:hidden;
+}
+.rules-do{background:#E5EBDD;color:var(--cocoa)}
+.rules-dont{background:var(--cocoa);color:#FFF9F0}
+.rules-panel-head{
+  position:relative;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  padding-bottom:25px;
+  margin-bottom:8px;
+  border-bottom:1px solid rgba(89,61,52,.18);
+}
+.rules-dont .rules-panel-head{border-color:rgba(255,249,240,.2)}
+.rules-panel-index{
+  display:block;
+  margin-bottom:10px;
+  font:800 9px var(--support);
+  letter-spacing:.15em;
+  opacity:.62;
+}
+.rules-panel-head h3{
+  margin:0;
+  font:600 clamp(44px,5vw,66px)/.9 var(--display);
+  letter-spacing:-.05em;
+}
+.rules-panel-head h3 span{color:var(--orange)}
+.rules-panel-mark{
+  display:grid;
+  place-items:center;
+  width:46px;height:46px;
+  border-radius:50%;
+  background:#C9D7BD;
+  color:#526846;
+  font:800 25px var(--support);
+}
+.rules-dont .rules-panel-mark{background:#D88757;color:#FFF9F0}
+.rules-list{display:grid}
+.rules-panel .rule{
+  display:grid;
+  grid-template-columns:26px 30px minmax(0,1fr);
+  gap:13px;
+  align-items:start;
+  padding:21px 0;
+  border-bottom:1px solid rgba(89,61,52,.14);
+}
+.rules-panel .rule:last-child{border-bottom:0;padding-bottom:2px}
+.rules-dont .rule{border-color:rgba(255,249,240,.15)}
+.rule-number{
+  padding-top:4px;
+  color:#9A897A;
+  font:800 10px var(--support);
+  letter-spacing:.06em;
+}
+.rules-dont .rule-number{color:#C7B4A6}
+.rules-panel .rule-symbol{
+  width:28px;height:28px;
+  flex:0 0 28px;
+  font:800 14px var(--support);
+}
+.rules-panel .rule-symbol.good{background:#C9D7BD;color:#526846}
+.rules-panel .rule-symbol.bad{background:#D88757;color:#FFF9F0}
+.rules-panel .rule b{
+  display:block;
+  margin:1px 0 6px;
+  font:800 15px/1.3 var(--support);
+  letter-spacing:.01em;
+}
+.rules-panel .rule p{
+  max-width:390px;
+  margin:0;
+  font:600 13px/1.65 var(--support);
+  color:#74685E;
+}
+.rules-dont .rule p{color:#D9C9BB}
+.rules-footerline{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  margin-top:24px;
+  padding-top:15px;
+  border-top:1px solid rgba(89,61,52,.22);
+  color:#8B7667;
+  font:800 9px var(--support);
+  letter-spacing:.13em;
+}
+@media(max-width:850px){
+  .rules-panels{gap:14px}
+  .rules-panel{padding:24px 20px}
+  .rules-panel .rule{grid-template-columns:20px 28px minmax(0,1fr);gap:9px}
+}
+@media(max-width:650px){
+  .rules-section{padding:82px 0 65px}
+  .rules-intro{grid-template-columns:1fr;gap:25px;margin-bottom:32px}
+  .rules-intro h2{font-size:clamp(62px,17vw,88px)}
+  .rules-intro-note{max-width:none;padding-left:18px}
+  .rules-intro-note p{font-size:16px}
+  .rules-panels{grid-template-columns:1fr;gap:14px}
+  .rules-panel{padding:25px 20px;border-radius:20px}
+  .rules-panel-head{padding-bottom:19px}
+  .rules-panel-head h3{font-size:52px}
+  .rules-panel .rule{padding:18px 0;grid-template-columns:22px 28px minmax(0,1fr);gap:10px}
+  .rules-panel .rule b{font-size:14px}
+  .rules-panel .rule p{font-size:12px}
+  .rules-footerline{flex-wrap:wrap;font-size:8px}
+  .rules-footerline span:last-child{width:100%}
+}
+
 </style>
 </head>
 <body>
@@ -549,18 +706,45 @@ body{font-size:17px}
       </div>
     </section>
 
-    <section class="section section-wrap rules-section" id="guidelines">
-      <div class="section-kicker"><span>06</span> / BRAND RULES</div>
-      <div class="rules-grid">
-        <div><p class="eyebrow">KEEP IT CONSISTENT</p><h2>Do's &<br><span>Don'ts.</span></h2></div>
-        <div class="rules-column">
-          <article class="rule"><span class="rule-symbol good">✓</span><div><b>Do</b><p>Dùng Cream làm nền chính và Cocoa cho chữ để giữ độ tương phản.</p></div></article>
-          <article class="rule"><span class="rule-symbol good">✓</span><div><b>Do</b><p>Dùng tối đa hai font trong một thiết kế social thông thường.</p></div></article>
-          <article class="rule"><span class="rule-symbol good">✓</span><div><b>Do</b><p>Ưu tiên ảnh pet thật, ánh sáng tự nhiên và sản phẩm rõ nét.</p></div></article>
-          <article class="rule"><span class="rule-symbol bad">×</span><div><b>Don't</b><p>Không kéo giãn, bóp méo hoặc tự ý đổi màu logo.</p></div></article>
-          <article class="rule"><span class="rule-symbol bad">×</span><div><b>Don't</b><p>Không lạm dụng sticker, họa tiết hoặc hiệu ứng gradient.</p></div></article>
-          <article class="rule"><span class="rule-symbol bad">×</span><div><b>Don't</b><p>Không để đồ họa trang trí lấn át hình ảnh sản phẩm và thú cưng.</p></div></article>
+    <section class="section rules-section" id="guidelines">
+      <div class="section-wrap">
+        <div class="section-kicker"><span>06</span> / BRAND RULES</div>
+        <div class="rules-intro">
+          <div>
+            <p class="eyebrow">THE CHB STANDARD</p>
+            <h2>Keep it<br><span>consistent.</span></h2>
+          </div>
+          <div class="rules-intro-note">
+            <span class="rules-paw" aria-hidden="true">✳</span>
+            <p>Một nhận diện tốt không chỉ đẹp ở một thiết kế — mà phải nhất quán trong mọi điểm chạm.</p>
+            <small>THE LITTLE DETAILS MAKE THE BRAND.</small>
+          </div>
         </div>
+        <div class="rules-panels">
+          <article class="rules-panel rules-do">
+            <div class="rules-panel-head">
+              <div><span class="rules-panel-index">01 / FOLLOW THESE</span><h3>DO<span>!</span></h3></div>
+              <span class="rules-panel-mark" aria-hidden="true">✓</span>
+            </div>
+            <div class="rules-list">
+              <div class="rule"><span class="rule-number">01</span><span class="rule-symbol good">✓</span><div><b>Giữ đúng bảng màu</b><p>Dùng Cream làm nền chính và Cocoa cho chữ để duy trì độ tương phản.</p></div></div>
+              <div class="rule"><span class="rule-number">02</span><span class="rule-symbol good">✓</span><div><b>Giữ typography gọn gàng</b><p>Ưu tiên tối đa hai kiểu chữ trong một thiết kế social thông thường.</p></div></div>
+              <div class="rule"><span class="rule-number">03</span><span class="rule-symbol good">✓</span><div><b>Để pet là nhân vật chính</b><p>Chọn ảnh thú cưng thật, ánh sáng tự nhiên và sản phẩm rõ nét.</p></div></div>
+            </div>
+          </article>
+          <article class="rules-panel rules-dont">
+            <div class="rules-panel-head">
+              <div><span class="rules-panel-index">02 / AVOID THESE</span><h3>DON'T<span>!</span></h3></div>
+              <span class="rules-panel-mark" aria-hidden="true">×</span>
+            </div>
+            <div class="rules-list">
+              <div class="rule"><span class="rule-number">01</span><span class="rule-symbol bad">×</span><div><b>Không biến dạng logo</b><p>Không kéo giãn, bóp méo hoặc tự ý thay đổi màu sắc logo.</p></div></div>
+              <div class="rule"><span class="rule-number">02</span><span class="rule-symbol bad">×</span><div><b>Không trang trí quá tay</b><p>Tránh lạm dụng sticker, họa tiết và hiệu ứng gradient.</p></div></div>
+              <div class="rule"><span class="rule-number">03</span><span class="rule-symbol bad">×</span><div><b>Không làm rối trọng tâm</b><p>Đừng để đồ họa trang trí lấn át sản phẩm và hình ảnh thú cưng.</p></div></div>
+            </div>
+          </article>
+        </div>
+        <div class="rules-footerline"><span>CHÂN BÔNG HOUSE</span><span>PLAYFUL · WARM · CONSISTENT</span><span>06 — END OF GUIDELINES</span></div>
       </div>
     </section>
   </main>
