@@ -57,8 +57,17 @@ a{color:inherit;text-decoration:none}
 .section{padding:112px 0}
 .section-kicker{font:700 10px var(--support);letter-spacing:.15em;color:#9A8779;margin-bottom:45px}
 .section-kicker span{color:var(--orange);margin-right:10px}
-.story-grid{display:grid;grid-template-columns:1fr 1.45fr .8fr;gap:35px;align-items:start}
+.story-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);column-gap:clamp(48px,7vw,100px);row-gap:48px;align-items:center}
 .story-grid .section-kicker{grid-column:1/-1;margin-bottom:0}
+.story-main{max-width:650px}
+.story-aside{display:grid;gap:0;padding:34px 38px;background:#F0E5D4;border:1px solid rgba(89,61,52,.12);border-radius:24px;position:relative;overflow:hidden}
+.story-aside-label{display:flex;justify-content:space-between;gap:16px;align-items:center;margin:0 0 16px;padding-bottom:17px;border-bottom:1px solid rgba(89,61,52,.18);font:800 10px var(--support);letter-spacing:.14em;color:var(--orange)}
+.story-aside-label span{font-size:9px;color:#9A8779;white-space:nowrap}
+.value-card{display:grid;grid-template-columns:42px 1fr;column-gap:14px;align-items:center;padding:19px 0;border:0;border-bottom:1px solid rgba(89,61,52,.15);border-radius:0;background:transparent}
+.value-card:last-child{border-bottom:0;padding-bottom:3px}
+.value-icon{grid-row:span 2;display:grid;place-items:center;width:40px;height:40px;margin:0;border-radius:50%;background:var(--cream);font-size:21px}
+.value-card b{font:600 22px var(--display)}
+.value-card p{font-size:14px;color:var(--muted);margin:3px 0 0}
 .story-main h2,.section-heading h2,.rules-grid h2{font:600 clamp(46px,5.3vw,68px)/.98 var(--display);letter-spacing:-.045em;margin:0 0 25px}
 .body-large{font-size:19px;line-height:1.65;font-weight:700;max-width:540px;margin:0 0 15px}
 .body-copy{font-size:14px;line-height:1.8;color:var(--muted);max-width:510px}
@@ -181,7 +190,7 @@ a{color:inherit;text-decoration:none}
 .site-footer>a{color:var(--peach)}
 @media(max-width:900px){
   .main-nav{gap:14px}.main-nav a{font-size:10px}.hero{min-height:570px}.hero-art{transform:scale(.9)}
-  .story-grid{grid-template-columns:1fr 1.5fr}.story-aside{grid-column:2;grid-template-columns:repeat(3,1fr)}
+  .story-grid{grid-template-columns:1fr 1fr;column-gap:35px}.story-aside{grid-column:auto;padding:26px}
   .palette-grid{grid-template-columns:repeat(3,1fr)}.swatch{min-height:230px}
   .element-grid{grid-template-columns:repeat(2,1fr)}.rules-grid{gap:35px}
 }
