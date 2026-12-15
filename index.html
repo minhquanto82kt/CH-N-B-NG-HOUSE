@@ -622,14 +622,123 @@ body{font-size:17px}
   .section-kicker span{flex-basis:32px;width:32px;height:32px;font-size:11px}
 }
 
+
+/* ===== Header refinement: remove the incorrect left logo ===== */
+.site-header{
+  height:82px;
+  display:grid;
+  grid-template-columns:minmax(190px,1fr) auto minmax(150px,1fr);
+  align-items:center;
+  gap:28px;
+  padding-inline:clamp(24px,5vw,80px);
+  background:rgba(248,241,227,.96);
+  border-bottom:1px solid rgba(89,61,52,.13);
+  box-shadow:0 5px 24px rgba(89,61,52,.045);
+}
+.header-context{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--cocoa);
+  font:900 11px/1 var(--support);
+  letter-spacing:.16em;
+  white-space:nowrap;
+}
+.header-context-dot{
+  width:9px;
+  height:9px;
+  flex:0 0 9px;
+  border-radius:50%;
+  background:var(--orange);
+  box-shadow:0 0 0 5px rgba(216,135,87,.14);
+}
+.header-context i{
+  padding-left:10px;
+  border-left:1px solid rgba(89,61,52,.22);
+  color:#9A8779;
+  font:800 10px/1 var(--support);
+  letter-spacing:.08em;
+}
+.main-nav{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:clamp(18px,2.3vw,34px);
+  color:#725E52;
+  font:800 13px/1 var(--support);
+  white-space:nowrap;
+}
+.main-nav a{
+  position:relative;
+  padding:12px 0;
+  transition:color .2s ease;
+}
+.main-nav a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:100%;
+  bottom:4px;
+  height:2px;
+  border-radius:2px;
+  background:var(--orange);
+  transition:right .2s ease;
+}
+.main-nav a:hover{color:var(--cocoa)}
+.main-nav a:hover::after{right:0}
+.header-cta{
+  justify-self:end;
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  padding:13px 19px;
+  border:1px solid rgba(89,61,52,.55);
+  border-radius:999px;
+  color:var(--cocoa);
+  background:transparent;
+  font:900 12px/1 var(--support);
+  letter-spacing:.035em;
+  transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease;
+}
+.header-cta span{margin:0;color:var(--orange);font-size:16px}
+.header-cta:hover{
+  background:var(--cocoa);
+  border-color:var(--cocoa);
+  color:var(--cream);
+  transform:translateY(-1px);
+}
+@media(max-width:900px){
+  .site-header{grid-template-columns:auto 1fr auto;gap:18px;padding-inline:4vw}
+  .header-context{font-size:9px;letter-spacing:.12em}
+  .main-nav{gap:15px}
+  .main-nav a{font-size:11px}
+  .header-cta{font-size:10px;padding:11px 14px}
+}
+@media(max-width:650px){
+  .site-header{
+    height:68px;
+    grid-template-columns:1fr auto;
+    gap:12px;
+    padding-inline:5vw;
+  }
+  .header-context{font-size:10px;letter-spacing:.13em}
+  .header-context i{font-size:9px}
+  .main-nav{display:none}
+  .header-cta{font-size:10px;padding:11px 14px}
+}
+@media(prefers-reduced-motion:reduce){
+  .main-nav a,.main-nav a::after,.header-cta{transition:none}
+}
+
 </style>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand-lockup" href="#top" aria-label="Chân Bông House — về đầu trang">
-      <span class="mini-mark" aria-hidden="true">✦</span>
-      <span>CHÂN BÔNG <b>HOUSE</b></span>
-    </a>
+    <div class="header-context" aria-label="Tài liệu nhận diện thương hiệu">
+      <span class="header-context-dot" aria-hidden="true"></span>
+      <span>BRAND GUIDELINES</span>
+      <i>2026</i>
+    </div>
     <nav class="main-nav" aria-label="Điều hướng chính">
       <a href="#story">Thương hiệu</a>
       <a href="#colors">Màu sắc</a>
