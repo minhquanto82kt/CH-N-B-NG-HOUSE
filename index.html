@@ -390,6 +390,37 @@ body{font-size:17px}
   .site-footer p,.site-footer>a{font-size:10px}
 }
 
+
+/* ===== Solid-color section backgrounds ===== */
+/* Use the existing brand palette to create a clearer visual rhythm. */
+.hero{
+  background:#F0E5D4;
+  border-radius:30px;
+  padding-inline:clamp(24px,5vw,72px);
+  margin-top:28px;
+}
+.story-grid,
+.type-section,
+.rules-section{
+  width:100%;
+  max-width:none;
+  padding-left:max(5vw,calc((100vw - 1280px)/2));
+  padding-right:max(5vw,calc((100vw - 1280px)/2));
+}
+.story-grid{background:#EBC6A8;}
+.type-section{background:#E8EDE3;}
+.color-section{background:#F3E2D5;}
+.applications-section{background:#E8EDE3;}
+.rules-section{background:#F0E5D4;}
+/* Keep cards distinct from their section backgrounds. */
+.story-aside{background:#F8F1E3;}
+.type-card{background:rgba(255,252,246,.78);}
+.mockup{background:#F8F1E3;}
+@media(max-width:650px){
+  .hero{width:92vw;padding-left:6vw;padding-right:6vw;margin-top:14px;border-radius:22px;}
+  .story-grid,.type-section,.rules-section{padding-left:5vw;padding-right:5vw;}
+}
+
 </style>
 </head>
 <body>
